@@ -1,11 +1,13 @@
 {
   "id": "t20-v14-fix",
   "title": "T20 v14 Fix",
-  "description": "Corrige o erro 'cfg is undefined' em rolagens do Tormenta20 no Foundry v14 (modo de mensagem inválido no applyMode).",
-  "version": "1.0.0",
+  "description": "Corrige o erro 'cfg is undefined' em rolagens do Tormenta20 no Foundry v14 (modo de mensagem inválido no applyMode). Também faz o chat do /stream esperar a animação do Dice So Nice.",
+  "version": "1.1.0",
   "compatibility": { "minimum": "14", "verified": "14" },
   "relationships": { "systems": [{ "id": "tormenta20", "type": "system" }] },
-  "esmodules": ["fix.js"],
+  "socket": true,
+  "esmodules": ["fix.js", "main.js"],
+  "styles": ["style.css"],
   "url": "https://github.com/Matheus-Murbach/Roll-Fix-v14-T20-Tormenta20",
   "manifest": "https://github.com/Matheus-Murbach/Roll-Fix-v14-T20-Tormenta20/releases/latest/download/module.json",
   "download": "https://github.com/Matheus-Murbach/Roll-Fix-v14-T20-Tormenta20/releases/latest/download/module.zip"
